@@ -1,0 +1,9 @@
+name: YenileVeDuzelt
+version: '1.0'
+main: com.sunucu.yenileveduzelt.AnaSinif
+api-version: '1.21'
+commands:
+  tumunuyenile:
+    description: Sunucuyu restart atmadan tamamen yeniler ve optimize eder.
+    permission: yenile.admin
+    permission-message: Bu komutu kullanma yetkiniz yok.
